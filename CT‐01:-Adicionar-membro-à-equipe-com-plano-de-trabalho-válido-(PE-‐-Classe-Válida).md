@@ -18,7 +18,7 @@ Dados:
 
 Ação/Passos:
 1. O usuário preenche os campos obrigatórios (Nome, CPF, Função, CH) e anexa o plano de trabalho.
-2.O usuário clica no botão para adicionar/salvar o membro.
+2. O usuário clica no botão para adicionar/salvar o membro.
 
 Resultado Esperado:
 1. Os dados são preenchidos e o arquivo é anexado sem erros.
