@@ -38,7 +38,6 @@
 2. O sistema intercepta a ação e realiza a validação do limite atual.
 3. A ação é bloqueada, a exceção _LimiteExcedidoException_ é lançada e o projeto continua com apenas 4 membros.
 
----
 
 ### Casos de Teste - Issue 0 - CT-01
 **ID:** CT-01
