@@ -44,7 +44,7 @@ Documentação de modelagem e especificação de testes baseada em Partição de
 # Sumário
 * [### ISSUE 0 - Cadastro de Novos Usuários no Sistema (Closed)](https://github.com/vilmar-classes-tads/LGPDTeam/wiki/Casos-de-Teste-%E2%80%90-Issue-0)
 
-* [### ISSUE 1 - Cadastro, Edição e Listagem de Editais (Closed)]()
+* [### ISSUE 1 - Cadastro, Edição e Listagem de Editais (Closed)](https://github.com/vilmar-classes-tads/LGPDTeam/wiki/Casos-de-Teste-%E2%80%90-Issue-1)
 
 * [### ISSUE 2 - Submissão e Edição de Projetos (Closed)]()
 
