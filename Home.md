@@ -1,3 +1,4 @@
+# Wiki de casos de teste
 Documentação de modelagem e especificação de testes baseada em Partição de Equivalência (PE) e Análise de Valor Limite (AVL).
 
 ## Estrutura do caso de Teste
