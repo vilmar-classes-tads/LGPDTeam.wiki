@@ -12,5 +12,5 @@
 2. Deixar os campos opcionais em branco.
 3. Submeter o cadastro (POST /cadastro).
 
-**Resultado Esperado: **
-O usuário é salvo com os perfis padrão ROLE_COORDENADOR e ROLE_AVALIADOR, a senha é armazenada em hash SHA-256 (não em texto puro) e ocorre redirecionamento para /login com a mensagem "Cadastro realizado com sucesso! Faça login para acessar a plataforma.".
+**Resultado Esperado:**
+O usuário é salvo com os perfis padrão _ROLE_COORDENADOR_ e _ROLE_AVALIADOR_, a senha é armazenada em hash SHA-256 (não em texto puro) e ocorre redirecionamento para /login com a mensagem **"Cadastro realizado com sucesso! Faça login para acessar a plataforma.**".
