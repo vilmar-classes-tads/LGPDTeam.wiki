@@ -38,7 +38,6 @@
 2. O sistema intercepta a ação e realiza a validação do limite atual.
 3. A ação é bloqueada, a exceção _LimiteExcedidoException_ é lançada e o projeto continua com apenas 4 membros.
 
-
 # Casos de Teste - Issue 0 - CT-01
 **ID:** CT-01
 
@@ -64,3 +63,28 @@
   1. O usuário é salvo com os perfis padrão `ROLE_COORDENADOR` e `ROLE_AVALIADOR`.
   2. A senha é armazenada em hash SHA-256 (não em texto puro).
   3. Ocorre redirecionamento para `/login` com a mensagem `"Cadastro realizado com sucesso! Faça login para acessar a plataforma."`.
+
+Casos de Teste ‐ Issue 0 ‐ CT‐02
+
+
+Casos de Teste ‐ Issue 0 ‐ CT‐03
+
+
+Casos de Teste ‐ Issue 0 ‐ CT‐04
+
+Casos de Teste ‐ Issue 0 ‐ CT‐05
+
+Casos de Teste ‐ Issue 0 ‐ CT‐06
+
+Casos de Teste ‐ Issue 0 ‐ CT‐07
+
+Casos de Teste ‐ Issue 0 ‐ CT‐08
+
+Casos de Teste ‐ Issue 0 ‐ CT‐09
+
+Casos de Teste ‐ Issue 0 ‐ CT‐10
+
+Casos de Teste ‐ Issue 0 ‐ CT‐11
+
+
+
