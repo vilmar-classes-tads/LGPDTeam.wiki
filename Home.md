@@ -1,7 +1,7 @@
-## Wiki de Casos de Teste
+# Wiki de Casos de Teste
 Documentação de modelagem e especificação de testes baseada em Partição de Equivalência (PE) e Análise de Valor Limite (AVL).
 
-# Estrutura do caso de Teste
+## Estrutura do caso de Teste
 
 **ID:** Identificador único (ex: CT-01).
 
@@ -16,7 +16,7 @@ Documentação de modelagem e especificação de testes baseada em Partição de
 
 **Resultado Esperado:** O comportamento correto exigido pela regra (ex: O sistema deve lançar a exceção LimiteBolsistasExcedidoException e não salvar o 5º membro).
 
-# EXEMPLO
+## EXEMPLO
 
 **ID:** CT-01
 
