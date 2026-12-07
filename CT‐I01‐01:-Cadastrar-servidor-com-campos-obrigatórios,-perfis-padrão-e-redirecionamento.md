@@ -1,4 +1,3 @@
-CT-I01-01: Cadastrar servidor com campos obrigatórios, perfis padrão e redirecionamento
 
 **ID:** CT-I01-01
 
