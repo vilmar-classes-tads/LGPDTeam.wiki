@@ -210,3 +210,110 @@ Links diretos para casos testes
 | 1     | O usuário/sistema tenta editar o Edital existente passando datas invertidas. | O método de validação intercepta a inversão de período.                                                          |
 | 2     | O usuário/sistema verifica o registro na listagem em memória.                | A edição é rejeitada com erro/exceção e o Edital mantém intactos os seus dados originais anteriores à tentativa. |
 
+ISSUE 2:
+
+### **CT-14: Editar projeto com status "Rascunho" atualizando todos os atributos (PE - Classe Válida)**
+
+**ID:** CT-14
+
+**Título:** Permitir edição dos atributos do projeto quando o status for "Rascunho"
+
+**Pré-condições:**
+
+* O sistema está acessível e o objeto `Projeto` está instanciado.
+* O projeto encontra-se com o status **"Rascunho"**.
+
+**Dados:**
+
+* Status atual: `"Rascunho"`
+* Título: `"Plataforma de Monitoramento Ambiental"`
+* Resumo: `"Sistema web para coleta de dados climáticos no campus."`
+* Palavras-chave: `"Meio Ambiente, IoT, Sustentabilidade"`
+* Público-alvo: `"Comunidade acadêmica e produtores locais"`
+* Área Temática: `"Tecnologia e Produção"`
+* Campus: `"Campus Centro"`
+* ODS: `"ODS 13 - Ação Contra a Mudança Global do Clima"`
+* Aceite do Termo de Compromisso: `true`
+
+| Passo | Ação/Passos                                                                                                                                                                                  | Resultado Esperado                                                                                             |
+| ----- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
+| 1     | O usuário/sistema chama o método `editarProjeto()` passando os novos valores para Título, Resumo, Palavras-chave, Público-alvo, Área Temática, Campus, ODS e Aceite do Termo de Compromisso. | O método verifica que o status é `"Rascunho"` (permitido) e processa a atualização sem lançar exceções.        |
+| 2     | Os atributos do projeto são consultados após a execução do método.                                                                                                                           | Todos os atributos (incluindo o booleano de aceite como `true`) refletem exatamente os novos dados informados. |
+
+---
+
+### **CT-15: Editar projeto com status "Em Correção" (PE - Classe Válida)**
+
+**ID:** CT-15
+
+**Título:** Permitir edição dos atributos do projeto quando o status for "Em Correção"
+
+**Pré-condições:**
+
+* O sistema está acessível e o objeto `Projeto` está instanciado.
+* O projeto encontra-se com o status **"Em Correção"**.
+
+**Dados:**
+
+* Status atual: `"Em Correção"`
+* Título: `"Plataforma de Monitoramento Ambiental - Revisado"`
+* Resumo: `"Resumo ajustado conforme parecer da avaliação."`
+* Palavras-chave: `"Meio Ambiente, Sensores, Clima"`
+* Público-alvo: `"Estudantes e comunidade externa"`
+* Área Temática: `"Meio Ambiente"`
+* Campus: `"Campus Norte"`
+* ODS: `"ODS 11 - Cidades e Comunidades Sustentáveis"`
+* Aceite do Termo de Compromisso: `true`
+
+| Passo | Ação/Passos                                                                       | Resultado Esperado                                                                                    |
+| ----- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- |
+| 1     | O usuário/sistema chama o método `editarProjeto()` informando os dados revisados. | O método valida que o status é `"Em Correção"` (permitido) e executa a alteração sem lançar exceções. |
+| 2     | Os atributos do projeto são verificados após a chamada.                           | Os dados do projeto são atualizados com os valores revisados.                                         |
+
+---
+
+### **CT-16: Bloquear edição de projeto já submetido (PE - Classe Inválida)**
+
+**ID:** CT-16
+
+**Título:** Lançar exceção ao tentar executar `editarProjeto()` quando o status for diferente de "Rascunho" ou "Em Correção"
+
+**Pré-condições:**
+
+* O sistema está acessível e o objeto `Projeto` está instanciado com dados originais válidos.
+* O projeto encontra-se com o status **"Submetido"** (representando qualquer status fora de `"Rascunho"` e `"Em Correção"`, como `"Em Avaliação"` ou `"Aprovado"`).
+
+**Dados:**
+
+* Status atual: `"Submetido"`
+* Título original: `"Projeto Original"`
+* Novo Título (tentativa de edição): `"Projeto Alterado Indevidamente"`
+
+| Passo | Ação/Passos                                                                                                                     | Resultado Esperado                                                                                                        |
+| ----- | ------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------- |
+| 1     | O usuário/sistema chama o método `editarProjeto()` tentando alterar o Título (ou qualquer outro atributo) do projeto submetido. | O método identifica que o status é diferente de `"Rascunho"` e `"Em Correção"` e **lança a exceção de negócio** esperada. |
+| 2     | Os atributos do projeto são verificados após a exceção.                                                                         | Nenhum atributo é alterado; o projeto mantém o Título original (`"Projeto Original"`) e seus demais dados intactos.       |
+
+---
+
+### **CT-17: Tratar tentativa de edição com status nulo ou vazio (Caso de Borda)**
+
+**ID:** CT-17
+
+**Título:** Impedir edição e lançar exceção de negócio quando o status do projeto for nulo ou vazio
+
+**Pré-condições:**
+
+* O sistema está acessível e o objeto `Projeto` está instanciado.
+* O atributo `status` do projeto está como `null` ou `""` (vazio).
+
+**Dados:**
+
+* Status atual: `null` (ou `""`)
+* Novo Título: `"Tentativa de Edição"`
+
+| Passo | Ação/Passos                                                                    | Resultado Esperado                                                                                                                         |
+| ----- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------------------------------------ |
+| 1     | O usuário/sistema chama o método `editarProjeto()` com o status nulo ou vazio. | O sistema **não** permite a edição e lança a exceção de regra de negócio prevista (evitando falha inesperada como `NullPointerException`). |
+| 2     | Os atributos do projeto são verificados após a tentativa.                      | Os dados do projeto permanecem inalterados.                                                                                                |
+
