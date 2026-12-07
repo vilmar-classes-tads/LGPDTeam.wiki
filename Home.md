@@ -46,11 +46,11 @@ Documentação de modelagem e especificação de testes baseada em Partição de
 
 * [### ISSUE 1 - Cadastro, Edição e Listagem de Editais (Closed)](https://github.com/vilmar-classes-tads/LGPDTeam/wiki/Casos-de-Teste-%E2%80%90-Issue-1)
 
-* [### ISSUE 2 - Submissão e Edição de Projetos (Closed)]()
+* [### ISSUE 2 - Submissão e Edição de Projetos (Closed)](https://github.com/vilmar-classes-tads/LGPDTeam/wiki/Casos-de-Teste-%E2%80%90-Issue-2)
 
-* [### ISSUE 3 - Adicionar/Remover Membros e Limite de 4 Planos (Open)]()
+* [### ISSUE 3 - Adicionar/Remover Membros e Limite de 4 Planos (Open)](https://github.com/vilmar-classes-tads/LGPDTeam/wiki/Casos-de-Teste-%E2%80%90-Issue-3)
 
-* [### ISSUE 4 - Listagem Administrativa com Filtros e Downloads (Open)]()
+* [### ISSUE 4 - Listagem Administrativa com Filtros e Downloads (Open)](https://github.com/vilmar-classes-tads/LGPDTeam/wiki/Casos-de-Teste-%E2%80%90-Issue-4)
 
 
 
