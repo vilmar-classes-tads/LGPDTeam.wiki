@@ -1,4 +1,4 @@
-- **ID:** `CT-I01-06`
+- **ID:** `CT-06`
 - **Título:** Bloquear cadastro com CPF já existente no sistema, mesmo com formatação diferente (`#12`)
 - **Técnica:** PE (Classe Inválida — Unicidade)
 - **Pré-condições:**
