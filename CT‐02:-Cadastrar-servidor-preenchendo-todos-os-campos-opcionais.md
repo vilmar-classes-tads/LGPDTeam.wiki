@@ -1,5 +1,5 @@
 
-- **ID:** `CT-I01-02`
+- **ID:** `CT-02`
 - **Título:** Cadastrar servidor com campos opcionais válidos e opção Sexo "Outro" (`#11`)
 - **Técnica:** PE (Classe Válida)
 - **Pré-condições:**
