@@ -1,4 +1,4 @@
-#Casos de Teste - Issue 4 - CT-01
+# Casos de Teste - Issue 4 - CT-01
 - **ID:** `CT-01`
 - **Título:** Listar todos os projetos para perfil Admin Geral sem filtros aplicados
 - **Técnica:** PE (Classe Válida)
@@ -12,7 +12,7 @@
 - **Resultado Esperado:**
   1. O sistema retorna **todos** os projetos cadastrados de todos os campi, editais, áreas e status.
 
-#Casos de Teste - Issue 4 - CT-02
+# Casos de Teste - Issue 4 - CT-02
 - **ID:** `CT-02`
 - **Título:** Filtrar projetos por Edital, Campus, Área e Status como Admin Geral
 - **Técnica:** PE (Classe Válida) / AVL (`0` resultados vs `>= 1` resultado)
@@ -28,7 +28,7 @@
   1. Na Consulta A, retorna exclusivamente os projetos que satisfazem todos os filtros simultaneamente.
   2. Na Consulta B, retorna lista vazia (`0` itens) com mensagem amigável, sem erro.
 
-#Casos de Teste - Issue 4 - CT-03
+# Casos de Teste - Issue 4 - CT-03
 - **ID:** `CT-03`
 - **Título:** Restringir listagem de Gestor/Diretor ao próprio Campus e status pertinentes à sua etapa
 - **Técnica:** PE (Classe Válida — Escopo restrito)
@@ -43,7 +43,7 @@
   1. O sistema exibe **somente** projetos do Campus `Recife` em status pertinentes à etapa do Gestor (ex.: `Submetido`).
   2. Projetos de `Olinda` e rascunhos fora da etapa não são exibidos.
 
-#Casos de Teste - Issue 4 - CT-04
+# Casos de Teste - Issue 4 - CT-04
 - **ID:** `CT-04`
 - **Título:** Garantir que Gestor/Diretor não visualize projetos de outro Campus ao forçar filtro
 - **Técnica:** PE (Classe Inválida — Tentativa de vazamento de escopo)
@@ -57,7 +57,7 @@
   1. O sistema ignora ou rejeita o filtro de outro campus (lista vazia ou erro de acesso negado).
   2. Nenhum projeto do Campus `Olinda` é exposto.
 
-#Casos de Teste - Issue 4 - CT-05
+# Casos de Teste - Issue 4 - CT-05
 - **ID:** `CT-05`
 - **Título:** Negar acesso à listagem administrativa para usuário sem perfil Admin ou Gestor
 - **Técnica:** PE (Classe Inválida — Controle de Acesso)
@@ -70,7 +70,7 @@
 - **Resultado Esperado:**
   1. O sistema nega o acesso retornando HTTP `403 Forbidden` e não expõe dados dos projetos.
 
-#Casos de Teste - Issue 4 - CT-06
+# Casos de Teste - Issue 4 - CT-06
 - **ID:** `CT-06`
 - **Título:** Baixar anexos e planos de trabalho de projeto de terceiros com perfil administrativo autorizado
 - **Técnica:** PE (Classe Válida)
@@ -86,7 +86,7 @@
   1. Em ambos os perfis o download é autorizado (HTTP `200 OK`).
   2. Os arquivos são baixados íntegros mesmo sem o usuário ser o dono do projeto.
 
-#Casos de Teste - Issue 4 - CT-07
+# Casos de Teste - Issue 4 - CT-07
 - **ID:** `CT-07`
 - **Título:** Impedir download fora do Campus do Gestor e tratar tentativa de download de anexo inexistente
 - **Técnica:** PE (Classe Inválida)
