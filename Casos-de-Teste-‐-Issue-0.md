@@ -14,3 +14,26 @@
 **Resultado Esperado:** O comportamento correto exigido pela regra (ex: O sistema deve lançar a exceção LimiteBolsistasExcedidoException e não salvar o 5º membro).
 
 # EXEMPLO
+
+**ID:** CT-01
+
+**Título:** Tentativa de adição de um 5º plano de trabalho (Acima do limite)
+
+**Pré-condições:** O projeto deve estar com o status "Rascunho" e já possuir exatamente 4 planos de trabalho cadastrados.
+
+**Dados:**
+* Nome: Discente 1
+* CPF: 222.222.222-22
+* Função: Colaborador
+* CH: 2h
+* Plano de trabalho: plano.pdf
+
+**Ação/Passos**
+1. Tentar instanciar ou cadastrar os dados do 5º bolsista.	
+2. Chamar o método _adicionarPlanoTrabalho_ passando o 5º bolsista.	
+3. Verificar o estado final do projeto.
+
+**Resultado Esperado**
+1. Os dados do bolsista são recebidos temporariamente.
+2. O sistema intercepta a ação e realiza a validação do limite atual.
+3. A ação é bloqueada, a exceção _LimiteExcedidoException_ é lançada e o projeto continua com apenas 4 membros.
