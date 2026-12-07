@@ -1,6 +1,6 @@
 - **ID:** `CT-05`
 - **Título:** Validar limite superior de dígitos do CPF com 12 dígitos (`#12`)
-- **Técnica:** AVL (Imediatamente acima do limite de 11 dígitos; limite exato de 11 dígitos coberto no `CT-I01-01`)
+- **Técnica:** AVL (Imediatamente acima do limite de 11 dígitos; limite exato de 11 dígitos coberto no `CT-01`)
 - **Pré-condições:**
   - Sistema acessível; demais campos válidos.
 - **Dados:**
