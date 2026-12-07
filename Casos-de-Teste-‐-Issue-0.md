@@ -39,7 +39,7 @@
 3. A ação é bloqueada, a exceção _LimiteExcedidoException_ é lançada e o projeto continua com apenas 4 membros.
 
 
-### Casos de Teste - Issue 0 - CT-01
+# Casos de Teste - Issue 0 - CT-01
 **ID:** CT-01
 
 - **Título:** Cadastrar servidor apenas com campos obrigatórios válidos (`#10`, `#15`, `#16`)
